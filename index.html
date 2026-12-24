@@ -1247,6 +1247,10 @@
     body.dark-mode [style*="#eff6ff"] strong, body.dark-mode [style*="#f0f9ff"] strong { color: #93c5fd !important; }
     body.dark-mode button:disabled { background-color: #1e293b !important; color: #64748b !important; border-color: #334155 !important; opacity: 0.7 !important; }
     body.dark-mode .locked-note { color: #fca5a5 !important; }
+
+    /* Popups largos: se pueden desplazar hasta los botones de abajo */
+    .modal-card { max-height: 90vh !important; overflow-y: auto !important; -webkit-overflow-scrolling: touch; }
+    .modal-backdrop { overflow-y: auto; align-items: flex-start !important; padding: 12px 0; }
 </style>
 </head>
 <body>
